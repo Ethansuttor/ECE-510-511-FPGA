@@ -1,0 +1,16 @@
+# Vivado generated directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+# Vivado logs
+*.log
+*.jou
+*.str
+*.xpr.bak
+
+# Design checkpoints (binary)
+*.dcp
